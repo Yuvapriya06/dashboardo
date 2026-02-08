@@ -1,0 +1,26 @@
+{
+  "temperature": "2.7",
+  "humidity": "70.3",
+  "storage": 120,
+  "temperatureHistory": [
+    3,
+    4,
+    5,
+    5,
+    6
+  ],
+  "humidityHistory": [
+    65,
+    66,
+    68,
+    70,
+    70
+  ],
+  "storageHistory": [
+    100,
+    105,
+    110,
+    115,
+    120
+  ]
+}
